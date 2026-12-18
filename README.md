@@ -35,24 +35,12 @@ This documentation directly demonstrates my expertise in **Networking**<small> (
 ### Dive In: Labs and Configurations
 
 -  [/docs](https://github.com/kurtwp/homelab/tree/main/docs) folder contains various equipment, default diagrams, and technical presentations.
--  [/certs](https://github.com/kurtwp/homelab/tree/main/certs) folder has the resourtces I used to achieve my JNCIA & CCNA certifications
+-  [/certs](https://github.com/kurtwp/homelab/tree/main/certs) folder has the resources I used to achieve my JNCIA & CCNA certifications
 -  [/projects](https://github.com/kurtwp/homelab/tree/main/projects) folder contains labs I set up and the steps and configuration files used to complete the labs.
--  My [/Home Lab](https://github.com/kurtwp/homelab/tree/main/projects/homeNetwork) Documentation pretaining to the **Evolution** of my Home Lab.
+-  My [/Home Lab](https://github.com/kurtwp/homelab/tree/main/projects/homeNetwork) Documentation pertaining to the **Evolution** of my Home Lab.
 -  My [resume](https://github.com/kurtwp/homelab/tree/main/resume)
 -  [2D Template Generator](https://github.com/kurtwp/template-generator-2d)
 -  [Markdown Editor](https://github.com/kurtwp/markdown)
 <!--
  [/ansible](https://github.com/kurtwp/homelab/tree/main/ansible) folder contains all playbooks for configuring services, managing users, and ensuring system compliance across my various servers.
-**kurtwp/kurtwp** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
 -->
