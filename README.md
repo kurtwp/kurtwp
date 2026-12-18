@@ -1,46 +1,31 @@
-# Kurt W. Pasewaldt 
-## My Home Lab Journey & Professional Portfolio
+# Hi, I'm Kurt 👋
 
-Welcome to my Github for **building, breaking, and learning**!
+I'm a network engineer (VoIP and data) who loves home labs. I build, break and learn at home, then write it up in plain language so others can follow along. Everything here is free to read and download, no account needed.
 
----------------
-My Github repository serves as my professional showcase, centered around my ongoing Home lab Projects.
-
-> By maintaining my Github repository as a **living sandbox**, it allows me to utilize my home lab as a test bench for maintaining and developing skills from **documentation** to **device setups** through **advanced configuration** and **automation scripting**.  
-
- ### Key Areas of Expertise Demonstrated:
-I use my homelab to document and practice core skills, including:
-
-- **Platform Engineering**: Bare-metal virtualization and container orchestration (Kubernetes, Docker).
-
-- **Networking & Security**: Network configuration, segmentation (VLANs), and firewall management.
-
-- **Cloud & Hybrid Integration**: Configuring seamless connections and services with public cloud providers.
-
-- **System Automation**: Creating reliable solutions for provisioning, configuration, and maintenance.
-  
-> The creation of the configuration files, scripts, and documentation pages here demonstrates my ability to build, manage, and secure IT environments.
-
-----------------
-###  What You'll Find Here:
-* **System Administration**: (Linux/Windows)
-* **Networking**: Setup and configurations of networking devices.
-* **Network Diagrams:** Documentation on VLANs, firewall rules, VPN setup, etc...
-* **Project Deep-Dives:** Case studies on deploying services such as **Troubleshooting, Wireshark/Tshark, Proxmox, Hyper-V, Self-hosting, and Protocols, e.g., SIP/RTP,** to name a few.
-* **Certification Journey:** What I used to help me pass the JNCIA and CCNA exams.
-
-This documentation directly demonstrates my expertise in **Networking**<small> (VoIP & Data)</small>, **Troubleshooting**, **Virtualization**, and **Documentation**. Feel free to explore my setup and the code behind it!
+**🌐 Start at my website: [pasewaldt.com](https://pasewaldt.com)**
 
 ---
-### Dive In: Labs and Configurations
 
--  [/docs](https://github.com/kurtwp/homelab/tree/main/docs) folder contains various equipment, default diagrams, and technical presentations.
--  [/certs](https://github.com/kurtwp/homelab/tree/main/certs) folder has the resources I used to achieve my JNCIA & CCNA certifications
--  [/projects](https://github.com/kurtwp/homelab/tree/main/projects) folder contains labs I set up and the steps and configuration files used to complete the labs.
--  My [/Home Lab](https://github.com/kurtwp/homelab/tree/main/projects/homeNetwork) Documentation pertaining to the **Evolution** of my Home Lab.
--  My [resume](https://github.com/kurtwp/homelab/tree/main/resume)
--  [2D Template Generator](https://github.com/kurtwp/template-generator-2d)
--  [Markdown Editor](https://github.com/kurtwp/markdown)
-<!--
- [/ansible](https://github.com/kurtwp/homelab/tree/main/ansible) folder contains all playbooks for configuring services, managing users, and ensuring system compliance across my various servers.
--->
+### 🧭 New to home labs? Start here
+
+- **[My lab write-ups](https://github.com/kurtwp/homelab#start-here)**: step-by-step guides to backups, my home network, a small Kubernetes cluster and more.
+- **[Free library](https://github.com/kurtwp/homelab/tree/main/docs)**: networking, Linux, security and certification PDFs, sorted by topic and ready to download.
+- **[How I passed the CCNA](https://github.com/kurtwp/homelab/blob/main/certs/CCNA.md)** and **[the JNCIA](https://github.com/kurtwp/homelab/blob/main/certs/JNCIA.md)**
+
+### 🛠️ Tools I built
+
+| Tool | What it does |
+|---|---|
+| **[Home Lab Manager](https://github.com/kurtwp/HomeLabManager)** | A free, self-hosted app that tracks your lab's IP addresses, devices and networks, scans for new devices and alerts you when something goes offline. |
+| **[1:1 Scale Print Designer](https://pasewaldt.com/template-generator-2d)** | Design templates in your browser and print them at true size. |
+| **[Wood Cutting Optimizer](https://github.com/kurtwp/CutList-Web)** | Plans your cuts so you waste as little wood as possible. |
+| **[Markdown Editor](https://github.com/kurtwp/markdown)** | A simple writing app with live preview, good for lab notes. |
+| **Scripts** | Everyday network helpers in [Python](https://github.com/kurtwp/Python), [Bash](https://github.com/kurtwp/Bash) and [Perl](https://github.com/kurtwp/Perl). |
+
+### 🧪 What's in my lab
+
+Mini PCs, a Synology NAS, Ubiquiti network gear and a small k3s Kubernetes cluster, plus plenty of Wireshark.
+
+### 📄 About me
+
+Cisco CCNA and Juniper JNCIA certified, with a focus on networking, troubleshooting, virtualization and documentation. [My resume](https://github.com/kurtwp/homelab/blob/main/resume/KurtPasewaldtResume.pdf)
