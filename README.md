@@ -14,11 +14,11 @@
 <table>
   <tr>
     <td width="50%" valign="top"><a href="https://youtu.be/Jej3GBkAPfc"><img src="assets/videos/start-a-home-lab.jpg" alt="Watch on YouTube: Start a Home Lab. No rack. No problem."></a><br><b><a href="https://youtu.be/Jej3GBkAPfc">Start a Home Lab: No Rack, No Expensive Hardware, No Problem</a></b><br>A four-minute tour of this lab and three easy steps to start yours. <a href="https://github.com/kurtwp/homelab/tree/main/projects/start-a-home-lab">Gear list and links</a></td>
-    <td width="50%" valign="top"><a href="https://youtu.be/qT7Fc8RAW0M"><img src="assets/videos/website-makeover.jpg" alt="Watch on YouTube: I Gave My Website an AI Makeover. The old page turns into the new one."></a><br><b><a href="https://youtu.be/qT7Fc8RAW0M">I Gave My Website an AI Makeover (No Coding by Me)</a></b><br>How this page and pasewaldt.com stopped reading like a resume, in plain English.</td>
+    <td width="50%" valign="top"><a href="https://youtu.be/qT7Fc8RAW0M"><img src="assets/videos/website-makeover.jpg" alt="Watch on YouTube: I Gave My Website an AI Makeover. The old page turns into the new one."></a><br><b><a href="https://youtu.be/qT7Fc8RAW0M">I Gave My Website an AI Makeover (No Coding by Me)</a></b><br>How this page and pasewaldt.com stopped reading like a resume, in plain English. <a href="https://github.com/kurtwp/claude-videos/tree/main/website-makeover">Prompts and before-and-after</a></td>
   </tr>
 </table>
 
-<p align="center"><a href="https://www.youtube.com/@kurtpasewaldt?sub_confirmation=1"><img src="https://img.shields.io/badge/subscribe-YouTube-E62117?style=for-the-badge&logo=youtube&logoColor=white" alt="Subscribe on YouTube"></a></p>
+<p align="center"><a href="https://github.com/kurtwp/claude-videos"><img src="https://img.shields.io/badge/prompts%20%26%20files-Claude%20videos-D97757?style=for-the-badge" alt="Prompts and files for my Claude videos"></a> <a href="https://www.youtube.com/@kurtpasewaldt?sub_confirmation=1"><img src="https://img.shields.io/badge/subscribe-YouTube-E62117?style=for-the-badge&logo=youtube&logoColor=white" alt="Subscribe on YouTube"></a></p>
 
 ## 🖥️ What's running
 
